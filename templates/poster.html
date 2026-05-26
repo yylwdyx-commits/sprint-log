@@ -1,0 +1,147 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  html, body {
+    margin: 0; padding: 0;
+    width: {{width}}px; height: {{height}}px;
+    background: #0b0b0c;
+    font-family: 'SF Mono', 'Menlo', 'JetBrains Mono', 'Monaco', 'Consolas', monospace;
+    color: #ededed;
+    overflow: hidden;
+  }
+  .frame {
+    position: absolute;
+    inset: 88px 120px;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+  }
+  .top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    color: #6a6a6a;
+    font-size: 22px;
+    letter-spacing: 0.10em;
+  }
+  .top .title { color: #ededed; letter-spacing: 0.22em; font-size: 24px; }
+  .top .dot   { color: #3a3a3a; padding: 0 14px; }
+
+  .center { align-self: center; margin-top: 40px; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0 96px;
+  }
+  .cell { border-top: 1px solid #1f1f20; padding-top: 36px; }
+  .num {
+    font-size: 200px;
+    line-height: 0.92;
+    letter-spacing: -0.045em;
+    color: #ffffff;
+    font-weight: 500;
+  }
+  .num .small { font-size: 100px; color: #c8c8c8; letter-spacing: 0; }
+  .num .tilde { font-size: 110px; color: #c8c8c8; }
+  .label {
+    margin-top: 32px;
+    font-size: 22px;
+    color: #888;
+    letter-spacing: 0.14em;
+  }
+
+  .tagline-top {
+    margin-top: 96px;
+    display: flex;
+    align-items: baseline;
+    gap: 32px;
+  }
+  .tagline-top .lead {
+    font-size: 88px;
+    color: #ffffff;
+    letter-spacing: -0.03em;
+    line-height: 1;
+  }
+  .tagline-top .lead .unit { font-size: 56px; color: #c8c8c8; }
+  .tagline-top .desc {
+    font-size: 26px;
+    color: #8a8a8a;
+    letter-spacing: 0.06em;
+  }
+  .tagline-top .desc .accent { color: #ededed; }
+
+  .tagline-bottom {
+    margin-top: 56px;
+    font-size: 28px;
+    color: #9c9c9c;
+    line-height: 1.7;
+    letter-spacing: 0.03em;
+  }
+  .tagline-bottom .prompt { color: #4a4a4a; padding-right: 14px; }
+  .tagline-bottom .accent { color: #ededed; }
+  .tagline-bottom .dim    { color: #4a4a4a; }
+
+  .bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-top: 1px solid #1f1f20;
+    padding-top: 32px;
+    color: #5a5a5a;
+    font-size: 20px;
+    letter-spacing: 0.18em;
+  }
+  .bottom .right { color: #8a8a8a; letter-spacing: 0.04em; font-style: italic; }
+  .empty { color: transparent; }
+</style>
+</head>
+<body>
+  <div class="frame">
+
+    <div class="top">
+      <div class="title">{{title}}</div>
+      <div>
+        <span>{{since}}</span>
+        <span class="dot">→</span>
+        <span>{{until}}</span>
+        {{topRightTagBlock}}
+      </div>
+    </div>
+
+    <div class="center">
+      <div class="grid">
+        <div class="cell">
+          <div class="num">{{daysNum}}</div>
+          <div class="label">{{daysLabel}}</div>
+        </div>
+        <div class="cell">
+          <div class="num">{{deploysNum}}</div>
+          <div class="label">{{deploysLabel}}</div>
+        </div>
+        <div class="cell">
+          <div class="num">{{locNum}}<span class="small">{{locUnit}}</span></div>
+          <div class="label">{{locLabel}}</div>
+        </div>
+        <div class="cell">
+          <div class="num"><span class="tilde">~</span>{{personDaysNum}}</div>
+          <div class="label">{{personDaysLabel}}</div>
+        </div>
+      </div>
+
+      <div class="tagline-top">
+        <div class="lead">{{leadFigure}}<span class="unit">{{leadUnit}}</span></div>
+        <div class="desc">{{taglineTopHtml}}</div>
+      </div>
+
+      <div class="tagline-bottom">{{taglineBottomHtml}}</div>
+    </div>
+
+    <div class="bottom">
+      <div>{{signatureLeft}}</div>
+      <div class="right">{{signatureRight}}</div>
+    </div>
+
+  </div>
+</body>
+</html>

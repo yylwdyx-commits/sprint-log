@@ -1,0 +1,47 @@
+{
+  "roots": ["."],
+  "since": "auto",
+  "until": "auto",
+  "codingDayRatio": 0.6,
+
+  "scan": {
+    "excludeDirs": [
+      "node_modules", ".next", "dist", "build", ".git",
+      "vendor", ".venv", "venv", "__pycache__", "target",
+      ".turbo", ".cache", "coverage", "out"
+    ],
+    "extensions": [
+      ".ts", ".tsx", ".js", ".jsx", ".mjs", ".cjs",
+      ".py", ".go", ".rs", ".java", ".kt", ".swift",
+      ".rb", ".php", ".css", ".scss", ".html", ".sql", ".sh"
+    ],
+    "deploySignals": [
+      "Dockerfile", "deploy.sh", "deploy.mjs",
+      ".github/workflows", "vercel.json", "netlify.toml",
+      "ecosystem.config.js", "ecosystem.config.cjs",
+      "fly.toml", "render.yaml", "app.yaml"
+    ]
+  },
+
+  "estimate": {
+    "locPerPersonDayHigh": 120,
+    "locPerPersonDayLow":  300,
+    "deployOverheadHighDays": 12,
+    "deployOverheadLowDays":  4,
+    "industryRateLowRMB":  2000,
+    "industryRateHighRMB": 3500
+  },
+
+  "poster": {
+    "template": "templates/poster.html",
+    "output": "out/sprint-log.png",
+    "width": 2560,
+    "height": 1440,
+    "title": "SPRINT LOG",
+    "topRightTag": "solo",
+    "taglineTop": "",
+    "taglineBottom": "",
+    "signatureLeft": "",
+    "signatureRight": ""
+  }
+}

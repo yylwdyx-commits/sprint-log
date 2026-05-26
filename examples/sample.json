@@ -1,0 +1,30 @@
+{
+  "window": { "since": "2026-02-01", "until": "2026-04-30" },
+  "rootsScanned": ["/example/code"],
+  "projects": [
+    { "name": "api-gateway",     "root": "/example/code/api-gateway",     "firstActivity": "2026-02-03T09:00:00Z", "lastActivity": "2026-04-28T18:00:00Z", "daysActive": 85, "files": 142, "loc": 18400, "hasDeploy": true,  "deploySignalsFound": ["Dockerfile", ".github/workflows"], "personDays": { "low": 65.3, "high": 165.3 } },
+    { "name": "billing-service", "root": "/example/code/billing-service", "firstActivity": "2026-02-10T10:00:00Z", "lastActivity": "2026-04-22T17:00:00Z", "daysActive": 72, "files": 96,  "loc": 11200, "hasDeploy": true,  "deploySignalsFound": ["Dockerfile", "fly.toml"],         "personDays": { "low": 41.3, "high": 105.3 } },
+    { "name": "admin-console",   "root": "/example/code/admin-console",   "firstActivity": "2026-02-15T14:00:00Z", "lastActivity": "2026-04-30T11:00:00Z", "daysActive": 75, "files": 88,  "loc": 9800,  "hasDeploy": true,  "deploySignalsFound": ["vercel.json"],                    "personDays": { "low": 36.7, "high": 93.7 } },
+    { "name": "data-pipeline",   "root": "/example/code/data-pipeline",   "firstActivity": "2026-03-01T08:00:00Z", "lastActivity": "2026-04-25T16:00:00Z", "daysActive": 56, "files": 64,  "loc": 7300,  "hasDeploy": false, "deploySignalsFound": [],                                 "personDays": { "low": 24.3, "high": 60.8 } },
+    { "name": "marketing-site",  "root": "/example/code/marketing-site",  "firstActivity": "2026-02-20T11:00:00Z", "lastActivity": "2026-03-30T15:00:00Z", "daysActive": 39, "files": 42,  "loc": 5200,  "hasDeploy": true,  "deploySignalsFound": ["netlify.toml"],                   "personDays": { "low": 21.3, "high": 55.3 } },
+    { "name": "auth-service",    "root": "/example/code/auth-service",    "firstActivity": "2026-02-05T09:00:00Z", "lastActivity": "2026-04-15T14:00:00Z", "daysActive": 70, "files": 58,  "loc": 6400,  "hasDeploy": true,  "deploySignalsFound": ["Dockerfile"],                     "personDays": { "low": 25.3, "high": 65.3 } },
+    { "name": "monitor",         "root": "/example/code/monitor",         "firstActivity": "2026-03-10T10:00:00Z", "lastActivity": "2026-04-20T12:00:00Z", "daysActive": 42, "files": 38,  "loc": 4100,  "hasDeploy": false, "deploySignalsFound": [],                                 "personDays": { "low": 13.7, "high": 34.2 } }
+  ],
+  "summary": {
+    "projectCount": 7,
+    "productionDeploys": 5,
+    "totalLoc": 62400,
+    "personDays": { "low": 227.9, "high": 579.9 },
+    "calendarDays": 89,
+    "codingDays": 53,
+    "perCodingDay": { "low": 4.3, "high": 10.9 },
+    "outsourcingEquivalentRMB": { "low": 455800, "high": 2029650 },
+    "formula": {
+      "locPerPersonDayLow": 300,
+      "locPerPersonDayHigh": 120,
+      "deployOverheadLowDays": 4,
+      "deployOverheadHighDays": 12,
+      "codingDayRatio": 0.6
+    }
+  }
+}
